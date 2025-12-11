@@ -1,0 +1,51 @@
+# Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build artifacts
+bin/
+obj/
+out/
+[Aa]pp_Data/
+[Aa]pp_DataTemp/
+
+# Publish output
+publish/
+
+# Logs
+*.log
+logs/
+
+# Configuration
+appsettings.Development.json
+appsettings.Local.json
+
+# Docker
+**/Dockerfile.deps
+**/docker-compose.*
+docker-compose.yml
+docker-compose.override.yml
+
+# Rider / JetBrains
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Other tools
+.env
+.env.*
+.vscode/
+
+# Native AOT publish cache
+artifacts/
